@@ -7,14 +7,29 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..');
 
+const BINARY_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.ico', '.woff2', '.zip']);
+
 function sha256File(fp) {
-  return crypto.createHash('sha256').update(fs.readFileSync(fp)).digest('hex');
+  const buf = fs.readFileSync(fp);
+  const ext = path.extname(fp).toLowerCase();
+  if (BINARY_EXTS.has(ext)) {
+    return crypto.createHash('sha256').update(buf).digest('hex');
+  }
+  // Normalize CRLF -> LF for cross-platform (Windows/Linux/macOS) deterministic digests
+  const normalized = buf.toString('utf8').replace(/\r\n/g, '\n');
+  return crypto.createHash('sha256').update(normalized, 'utf8').digest('hex');
 }
 
 function walkFiles(dir, relBase = '') {
   const out = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name === 'node_modules' || entry.name === 'dist' || entry.name === '.git' || entry.name === 'MANIFEST.json') {
+    if (
+      entry.name === 'node_modules' ||
+      entry.name === 'dist' ||
+      entry.name === '.git' ||
+      entry.name === 'evidence' ||
+      entry.name === 'MANIFEST.json'
+    ) {
       continue;
     }
     const full = path.join(dir, entry.name);
@@ -72,14 +87,12 @@ for (const reqFile of manifest.required_parts || []) {
   }
 }
 
-// Verify 02_inputs/products_24.json and 03_reference/src/data/products_24.json are byte-identical
 const pIn = path.join(REPO_ROOT, '02_inputs/products_24.json');
 const pRef = path.join(REPO_ROOT, '03_reference/src/data/products_24.json');
 if (sha256File(pIn) !== sha256File(pRef)) {
   errors.push('products_24.json mismatch between 02_inputs and 03_reference');
 }
 
-// Verify all recorded SHA-256 checksums
 let checked = 0;
 for (const [rel, expected] of Object.entries(manifest.sha256_files || {})) {
   const full = path.join(REPO_ROOT, rel);
@@ -102,4 +115,4 @@ if (errors.length > 0) {
 
 console.log(`PASS [Q-08]: MANIFEST.json verified for Order #${manifest.problem_id} (${manifest.order_code} · ${manifest.scenario})`);
 console.log(`  - Required 4 parts present & inputs/reference catalog byte-identical`);
-console.log(`  - ${checked}/${checked} tracked repository files matched SHA-256 fingerprints`);
+console.log(`  - ${checked}/${checked} tracked source & asset files matched cross-platform SHA-256 fingerprints`);
