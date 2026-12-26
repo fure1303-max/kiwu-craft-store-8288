@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "name_zh": "器物社",
+    "name_en": "Kiwu Craft Store",
+    "tagline": "手造器物 · 日用之美",
+    "currency": "CNY",
+    "currency_symbol": "¥"
+  },
+  "colors": {
+    "bg_canvas": "#FAF7F2",
+    "bg_surface": "#FFFFFF",
+    "bg_subtle": "#F3EDE3",
+    "bg_dark": "#1F1D1A",
+    "text_primary": "#1F1D1A",
+    "text_secondary": "#57524A",
+    "text_on_accent": "#FFFFFF",
+    "accent_terracotta": "#9A4D2E",
+    "accent_terracotta_hover": "#7D3C22",
+    "accent_celadon": "#465D52",
+    "border_subtle": "#E5DDD0",
+    "border_strong": "#C9BFA9",
+    "status_success": "#2D6A4F",
+    "status_warning": "#9A5B13",
+    "status_error": "#B42318"
+  },
+  "typography": {
+    "font_serif": "\"Noto Serif SC\", \"Songti SC\", \"STSong\", Georgia, serif",
+    "font_sans": "\"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", system-ui, -apple-system, sans-serif",
+    "font_mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+    "scale": {
+      "hero": "clamp(2rem, 4vw, 3.25rem)",
+      "h2": "1.5rem",
+      "h3": "1.125rem",
+      "body": "0.9375rem",
+      "small": "0.8125rem"
+    }
+  },
+  "spacing": {
+    "container_max_px": 1280,
+    "grid_gap_px": 24,
+    "radius_sm": "6px",
+    "radius_md": "12px",
+    "radius_lg": "18px",
+    "radius_pill": "999px"
+  },
+  "pricing_rules": {
+    "free_shipping_threshold_cents": 30000,
+    "shipping_fee_cents": 1800,
+    "coupons": [
+      {
+        "code": "CRAFT10",
+        "type": "percent",
+        "rate": 0.1,
+        "min_subtotal_cents": 0,
+        "description": "全单 9 折（不与满减叠加）"
+      },
+      {
+        "code": "WELCOME30",
+        "type": "fixed",
+        "discount_cents": 3000,
+        "min_subtotal_cents": 26000,
+        "description": "满 ¥260 减 ¥30（不与折扣券叠加）"
+      }
+    ]
+  }
+}

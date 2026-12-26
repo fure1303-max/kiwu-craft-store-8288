@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="草木染粗织亚麻餐垫四片装 - 蓝靛草木染">
+
+  <defs>
+    <linearGradient id="bg_kw-22_2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F0EA"/>
+      <stop offset="100%" stop-color="#E7DFD4"/>
+    </linearGradient>
+    <radialGradient id="glaze_kw-22_2" cx="36%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F0E9DE"/>
+      <stop offset="55%" stop-color="#495B6E"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0.92"/>
+    </radialGradient>
+    <linearGradient id="rim_kw-22_2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#495B6E"/>
+      <stop offset="50%" stop-color="#F0E9DE"/>
+      <stop offset="100%" stop-color="#495B6E"/>
+    </linearGradient>
+    <radialGradient id="shadow_kw-22_2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F1D1A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg_kw-22_2)"/>
+  <rect x="0" y="338" width="480" height="142" fill="#E8DFD1" opacity="0.45"/>
+  <line x1="0" y1="338" x2="480" y2="338" stroke="#D5C8B5" stroke-width="1"/>
+  <ellipse cx="240" cy="368" rx="122" ry="22" fill="url(#shadow_kw-22_2)"/>
+
+
+  <path d="M116 176 L364 176 L346 346 L134 346 Z" fill="url(#glaze_kw-22_2)" stroke="#495B6E" stroke-width="2"/>
+  <path d="M138 196 L342 196 M136 226 L344 226 M135 256 L345 256 M134 286 L346 286 M134 316 L346 316" stroke="#F0E9DE" stroke-width="2" opacity="0.45"/>
+  <path d="M174 176 L168 346 M218 176 L216 346 M262 176 L264 346 M306 176 L312 346" stroke="#F0E9DE" stroke-width="1.5" opacity="0.3"/>
+  <path d="M134 346 L134 362 M154 346 L154 362 M174 346 L174 362 M194 346 L194 362 M214 346 L214 362 M234 346 L234 362 M254 346 L254 362 M274 346 L274 362 M294 346 L294 362 M314 346 L314 362 M334 346 L334 362" stroke="#495B6E" stroke-width="2.5"/>
+
+  <text x="28" y="454" font-family="Georgia, serif" font-size="13" fill="#6B6257" letter-spacing="2">KIWU STUDIO · KW-22_2</text>
+</svg>

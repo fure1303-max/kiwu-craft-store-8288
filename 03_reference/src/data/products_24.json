@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "kw-01",
+    "name": "暮山窑变建盏主人杯",
+    "subtitle": "1300℃柴烧还原焰 · 兔毫自然结晶",
+    "category": "茶器",
+    "material": "粗陶",
+    "rating": 4.9,
+    "salesCount": 318,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-01.svg",
+    "skus": [
+      {
+        "skuId": "KW01-OB-120",
+        "colorName": "曜黑兔毫",
+        "colorHex": "#2E2723",
+        "size": "120ml",
+        "priceCents": 19800,
+        "stock": 14,
+        "image": "assets/products/kw-01.svg"
+      },
+      {
+        "skuId": "KW01-AG-120",
+        "colorName": "秋栗油滴",
+        "colorHex": "#7B533B",
+        "size": "120ml",
+        "priceCents": 21800,
+        "stock": 6,
+        "image": "assets/products/kw-01_2.svg"
+      },
+      {
+        "skuId": "KW01-SN-150",
+        "colorName": "霜雪窑变",
+        "colorHex": "#B4A99A",
+        "size": "150ml",
+        "priceCents": 23800,
+        "stock": 0,
+        "image": "assets/products/kw-01_3.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "暮山窑变建盏主人杯摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-02",
+    "name": "青影手拉胚侧把急须壶",
+    "subtitle": "景德镇原矿青灰釉 · 180ml 一人茶",
+    "category": "茶器",
+    "material": "青瓷",
+    "rating": 4.8,
+    "salesCount": 245,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然青瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-02.svg",
+    "skus": [
+      {
+        "skuId": "KW02-CL-180",
+        "colorName": "烟雨青釉",
+        "colorHex": "#5A6E62",
+        "size": "180ml",
+        "priceCents": 32800,
+        "stock": 9,
+        "image": "assets/products/kw-02.svg"
+      },
+      {
+        "skuId": "KW02-MO-220",
+        "colorName": "苍苔亚光",
+        "colorHex": "#415247",
+        "size": "220ml",
+        "priceCents": 36800,
+        "stock": 3,
+        "image": "assets/products/kw-02_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "青影手拉胚侧把急须壶摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-03",
+    "name": "素月薄胎白瓷三才盖碗",
+    "subtitle": "德化高白玉瓷 · 断水利落不烫手",
+    "category": "茶器",
+    "material": "白瓷",
+    "rating": 4.9,
+    "salesCount": 412,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然白瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-03.svg",
+    "skus": [
+      {
+        "skuId": "KW03-IV-140",
+        "colorName": "象牙素白",
+        "colorHex": "#ECE7DE",
+        "size": "140ml",
+        "priceCents": 16800,
+        "stock": 22,
+        "image": "assets/products/kw-03.svg"
+      },
+      {
+        "skuId": "KW03-GD-160",
+        "colorName": "描金素白",
+        "colorHex": "#DFD7C8",
+        "size": "160ml",
+        "priceCents": 19800,
+        "stock": 8,
+        "image": "assets/products/kw-03_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "素月薄胎白瓷三才盖碗摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-04",
+    "name": "溪石手工鹰嘴公道杯",
+    "subtitle": "手作捏口断水 · 粗陶施透明化妆土",
+    "category": "茶器",
+    "material": "粗陶",
+    "rating": 4.7,
+    "salesCount": 189,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-04.svg",
+    "skus": [
+      {
+        "skuId": "KW04-SD-220",
+        "colorName": "溪沙灰褐",
+        "colorHex": "#8B7765",
+        "size": "220ml",
+        "priceCents": 12800,
+        "stock": 16,
+        "image": "assets/products/kw-04.svg"
+      },
+      {
+        "skuId": "KW04-IR-220",
+        "colorName": "铁锈黑釉",
+        "colorHex": "#3B322D",
+        "size": "220ml",
+        "priceCents": 13800,
+        "stock": 0,
+        "image": "assets/products/kw-04_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "溪石手工鹰嘴公道杯摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-05",
+    "name": "山岚双耳手冲咖啡杯",
+    "subtitle": "温润厚胎锁温 · 底部露胎粗陶肌理",
+    "category": "茶器",
+    "material": "粗陶",
+    "rating": 4.8,
+    "salesCount": 520,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-05.svg",
+    "skus": [
+      {
+        "skuId": "KW05-TC-280",
+        "colorName": "赤陶橘红",
+        "colorHex": "#A55B3D",
+        "size": "280ml",
+        "priceCents": 11800,
+        "stock": 19,
+        "image": "assets/products/kw-05.svg"
+      },
+      {
+        "skuId": "KW05-OT-280",
+        "colorName": "燕麦芝麻",
+        "colorHex": "#D2C5B4",
+        "size": "280ml",
+        "priceCents": 11800,
+        "stock": 11,
+        "image": "assets/products/kw-05_2.svg"
+      },
+      {
+        "skuId": "KW05-SL-340",
+        "colorName": "黛岩蓝灰",
+        "colorHex": "#4F5D6B",
+        "size": "340ml",
+        "priceCents": 13800,
+        "stock": 4,
+        "image": "assets/products/kw-05_3.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "山岚双耳手冲咖啡杯摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-06",
+    "name": "霜降锤纹青瓷品茗杯对装",
+    "subtitle": "冰裂开片养出金丝茶纹 · 礼盒两只",
+    "category": "茶器",
+    "material": "青瓷",
+    "rating": 4.9,
+    "salesCount": 276,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然青瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-06.svg",
+    "skus": [
+      {
+        "skuId": "KW06-ME-065",
+        "colorName": "梅子青",
+        "colorHex": "#6E877E",
+        "size": "65ml×2",
+        "priceCents": 15800,
+        "stock": 15,
+        "image": "assets/products/kw-06.svg"
+      },
+      {
+        "skuId": "KW06-PK-065",
+        "colorName": "粉青开片",
+        "colorHex": "#9AB0A7",
+        "size": "65ml×2",
+        "priceCents": 16800,
+        "stock": 5,
+        "image": "assets/products/kw-06_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "霜降锤纹青瓷品茗杯对装摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-07",
+    "name": "原野芝麻釉手工平盘",
+    "subtitle": "手拍微弧盘沿 · 适合西餐与甜品摆盘",
+    "category": "餐具",
+    "material": "白瓷",
+    "rating": 4.8,
+    "salesCount": 364,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然白瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-07.svg",
+    "skus": [
+      {
+        "skuId": "KW07-SM-20",
+        "colorName": "芝麻奶白",
+        "colorHex": "#DCD4C7",
+        "size": "8寸(20cm)",
+        "priceCents": 10800,
+        "stock": 25,
+        "image": "assets/products/kw-07.svg"
+      },
+      {
+        "skuId": "KW07-SM-25",
+        "colorName": "芝麻奶白",
+        "colorHex": "#DCD4C7",
+        "size": "10寸(25cm)",
+        "priceCents": 14800,
+        "stock": 12,
+        "image": "assets/products/kw-07_2.svg"
+      },
+      {
+        "skuId": "KW07-CH-25",
+        "colorName": "焦糖褐边",
+        "colorHex": "#8B634B",
+        "size": "10寸(25cm)",
+        "priceCents": 15800,
+        "stock": 0,
+        "image": "assets/products/kw-07_3.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "原野芝麻釉手工平盘摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-08",
+    "name": "云海手捏不规则拉面深碗",
+    "subtitle": "高足隔热防滑 · 1100ml 充裕容量",
+    "category": "餐具",
+    "material": "粗陶",
+    "rating": 4.7,
+    "salesCount": 298,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-08.svg",
+    "skus": [
+      {
+        "skuId": "KW08-IN-1100",
+        "colorName": "海盐靛灰",
+        "colorHex": "#4C585F",
+        "size": "1100ml",
+        "priceCents": 13600,
+        "stock": 17,
+        "image": "assets/products/kw-08.svg"
+      },
+      {
+        "skuId": "KW08-CL-1100",
+        "colorName": "暖陶米褐",
+        "colorHex": "#9C7B63",
+        "size": "1100ml",
+        "priceCents": 13600,
+        "stock": 9,
+        "image": "assets/products/kw-08_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "云海手捏不规则拉面深碗摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-09",
+    "name": "竹露青瓷高足点心碟",
+    "subtitle": "宋代影青釉色 · 茶点果盘两宜",
+    "category": "餐具",
+    "material": "青瓷",
+    "rating": 4.9,
+    "salesCount": 174,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然青瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-09.svg",
+    "skus": [
+      {
+        "skuId": "KW09-SC-16",
+        "colorName": "影青釉",
+        "colorHex": "#7B968B",
+        "size": "16cm",
+        "priceCents": 14200,
+        "stock": 10,
+        "image": "assets/products/kw-09.svg"
+      },
+      {
+        "skuId": "KW09-SC-20",
+        "colorName": "影青釉",
+        "colorHex": "#7B968B",
+        "size": "20cm",
+        "priceCents": 17800,
+        "stock": 7,
+        "image": "assets/products/kw-09_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "竹露青瓷高足点心碟摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-10",
+    "name": "早安厚胎燕麦早餐碗",
+    "subtitle": "手工旋纹外壁 · 微波炉与洗碗机可用",
+    "category": "餐具",
+    "material": "白瓷",
+    "rating": 4.6,
+    "salesCount": 430,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然白瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-10.svg",
+    "skus": [
+      {
+        "skuId": "KW10-CR-550",
+        "colorName": "奶油白",
+        "colorHex": "#E6DFD3",
+        "size": "550ml",
+        "priceCents": 8800,
+        "stock": 30,
+        "image": "assets/products/kw-10.svg"
+      },
+      {
+        "skuId": "KW10-SG-550",
+        "colorName": "鼠尾草绿",
+        "colorHex": "#7E8E7D",
+        "size": "550ml",
+        "priceCents": 9600,
+        "stock": 14,
+        "image": "assets/products/kw-10_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "早安厚胎燕麦早餐碗摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-11",
+    "name": "黑胡桃木整木手工餐盘",
+    "subtitle": "北美 FAS 级黑胡桃 · 食用级木蜡油",
+    "category": "餐具",
+    "material": "胡桃木",
+    "rating": 4.9,
+    "salesCount": 212,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然胡桃木原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-11.svg",
+    "skus": [
+      {
+        "skuId": "KW11-WN-30",
+        "colorName": "深胡桃原木",
+        "colorHex": "#5B3E2B",
+        "size": "30×18cm",
+        "priceCents": 22800,
+        "stock": 11,
+        "image": "assets/products/kw-11.svg"
+      },
+      {
+        "skuId": "KW11-WN-38",
+        "colorName": "深胡桃加长",
+        "colorHex": "#4A3121",
+        "size": "38×22cm",
+        "priceCents": 28800,
+        "stock": 4,
+        "image": "assets/products/kw-11_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "黑胡桃木整木手工餐盘摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-12",
+    "name": "窑火赤陶双耳汤盅",
+    "subtitle": "直火可炖煮 · 冬季煲汤慢炖器",
+    "category": "餐具",
+    "material": "粗陶",
+    "rating": 4.8,
+    "salesCount": 156,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-12.svg",
+    "skus": [
+      {
+        "skuId": "KW12-TR-1600",
+        "colorName": "赤陶原色",
+        "colorHex": "#9A4D2E",
+        "size": "1600ml",
+        "priceCents": 34800,
+        "stock": 6,
+        "image": "assets/products/kw-12.svg"
+      },
+      {
+        "skuId": "KW12-BK-1600",
+        "colorName": "炭黑哑光",
+        "colorHex": "#2E2B29",
+        "size": "1600ml",
+        "priceCents": 36800,
+        "stock": 2,
+        "image": "assets/products/kw-12_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "窑火赤陶双耳汤盅摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-13",
+    "name": "孤峰细颈单枝粗陶花瓶",
+    "subtitle": "极简窄口插一枝枯木或马醉木",
+    "category": "花器",
+    "material": "粗陶",
+    "rating": 4.9,
+    "salesCount": 287,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-13.svg",
+    "skus": [
+      {
+        "skuId": "KW13-ST-24",
+        "colorName": "砾石暖灰",
+        "colorHex": "#7C6E60",
+        "size": "高24cm",
+        "priceCents": 24800,
+        "stock": 13,
+        "image": "assets/products/kw-13.svg"
+      },
+      {
+        "skuId": "KW13-CH-24",
+        "colorName": "烟熏炭黑",
+        "colorHex": "#383431",
+        "size": "高24cm",
+        "priceCents": 26800,
+        "stock": 5,
+        "image": "assets/products/kw-13_2.svg"
+      },
+      {
+        "skuId": "KW13-ST-32",
+        "colorName": "砾石高款",
+        "colorHex": "#7C6E60",
+        "size": "高32cm",
+        "priceCents": 31800,
+        "stock": 0,
+        "image": "assets/products/kw-13_3.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "孤峰细颈单枝粗陶花瓶摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-14",
+    "name": "满月手拉胚宽腹圆花器",
+    "subtitle": "温润哑光白釉 · 桌面低矮花艺容器",
+    "category": "花器",
+    "material": "白瓷",
+    "rating": 4.8,
+    "salesCount": 198,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然白瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-14.svg",
+    "skus": [
+      {
+        "skuId": "KW14-MW-18",
+        "colorName": "月白哑釉",
+        "colorHex": "#E0D8CC",
+        "size": "径18cm",
+        "priceCents": 26800,
+        "stock": 8,
+        "image": "assets/products/kw-14.svg"
+      },
+      {
+        "skuId": "KW14-SD-18",
+        "colorName": "砂砾米黄",
+        "colorHex": "#C9B79C",
+        "size": "径18cm",
+        "priceCents": 27800,
+        "stock": 6,
+        "image": "assets/products/kw-14_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "满月手拉胚宽腹圆花器摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-15",
+    "name": "寒潭冰裂青瓷长颈瓶",
+    "subtitle": "龙泉传统哥窑开片 · 静置即成风景",
+    "category": "花器",
+    "material": "青瓷",
+    "rating": 5.0,
+    "salesCount": 134,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然青瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-15.svg",
+    "skus": [
+      {
+        "skuId": "KW15-GY-26",
+        "colorName": "哥窑粉青",
+        "colorHex": "#5D756D",
+        "size": "高26cm",
+        "priceCents": 42800,
+        "stock": 5,
+        "image": "assets/products/kw-15.svg"
+      },
+      {
+        "skuId": "KW15-MY-26",
+        "colorName": "米黄开片",
+        "colorHex": "#C7B596",
+        "size": "高26cm",
+        "priceCents": 44800,
+        "stock": 2,
+        "image": "assets/products/kw-15_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "寒潭冰裂青瓷长颈瓶摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-16",
+    "name": "岩壁肌理手工雕刻花盆",
+    "subtitle": "底部带透气孔与配套接水托盘",
+    "category": "花器",
+    "material": "粗陶",
+    "rating": 4.7,
+    "salesCount": 224,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-16.svg",
+    "skus": [
+      {
+        "skuId": "KW16-CL-15",
+        "colorName": "红泥原土",
+        "colorHex": "#8F654D",
+        "size": "口径15cm",
+        "priceCents": 16800,
+        "stock": 18,
+        "image": "assets/products/kw-16.svg"
+      },
+      {
+        "skuId": "KW16-GY-15",
+        "colorName": "火山灰黑",
+        "colorHex": "#484441",
+        "size": "口径15cm",
+        "priceCents": 17800,
+        "stock": 10,
+        "image": "assets/products/kw-16_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "岩壁肌理手工雕刻花盆摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-17",
+    "name": "静水一叶线香香插",
+    "subtitle": "长条接灰船形盘 · 适配 2mm 细线香",
+    "category": "香器",
+    "material": "白瓷",
+    "rating": 4.9,
+    "salesCount": 392,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然白瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-17.svg",
+    "skus": [
+      {
+        "skuId": "KW17-WH-22",
+        "colorName": "素白哑光",
+        "colorHex": "#DFD8CD",
+        "size": "长22cm",
+        "priceCents": 11800,
+        "stock": 24,
+        "image": "assets/products/kw-17.svg"
+      },
+      {
+        "skuId": "KW17-BK-22",
+        "colorName": "墨黑铁釉",
+        "colorHex": "#302D2A",
+        "size": "长22cm",
+        "priceCents": 12800,
+        "stock": 12,
+        "image": "assets/products/kw-17_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "静水一叶线香香插摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-18",
+    "name": "青岚三足塔香倒流炉",
+    "subtitle": "手工镂空炉盖 · 附防火棉垫",
+    "category": "香器",
+    "material": "青瓷",
+    "rating": 4.8,
+    "salesCount": 165,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然青瓷原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-18.svg",
+    "skus": [
+      {
+        "skuId": "KW18-CL-11",
+        "colorName": "青瓷釉",
+        "colorHex": "#556E65",
+        "size": "径11cm",
+        "priceCents": 25800,
+        "stock": 7,
+        "image": "assets/products/kw-18.svg"
+      },
+      {
+        "skuId": "KW18-CL-14",
+        "colorName": "青瓷大号",
+        "colorHex": "#455B53",
+        "size": "径14cm",
+        "priceCents": 31800,
+        "stock": 3,
+        "image": "assets/products/kw-18_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "青岚三足塔香倒流炉摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-19",
+    "name": "枯山水粗陶香皿套装",
+    "subtitle": "含铜质九孔香插与白石英细砂",
+    "category": "香器",
+    "material": "粗陶",
+    "rating": 4.7,
+    "salesCount": 143,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然粗陶原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-19.svg",
+    "skus": [
+      {
+        "skuId": "KW19-BR-18",
+        "colorName": "枯木深褐",
+        "colorHex": "#6E5D50",
+        "size": "径18cm",
+        "priceCents": 18800,
+        "stock": 9,
+        "image": "assets/products/kw-19.svg"
+      },
+      {
+        "skuId": "KW19-GR-18",
+        "colorName": "浅灰石纹",
+        "colorHex": "#9B968F",
+        "size": "径18cm",
+        "priceCents": 18800,
+        "stock": 0,
+        "image": "assets/products/kw-19_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "枯山水粗陶香皿套装摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-20",
+    "name": "胡桃木嵌铜线香盒",
+    "subtitle": "磁吸滑盖 · 便携收纳 21cm 线香",
+    "category": "香器",
+    "material": "胡桃木",
+    "rating": 4.9,
+    "salesCount": 261,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然胡桃木原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-20.svg",
+    "skus": [
+      {
+        "skuId": "KW20-WN-23",
+        "colorName": "北美黑胡桃",
+        "colorHex": "#63432D",
+        "size": "23.5cm",
+        "priceCents": 14800,
+        "stock": 20,
+        "image": "assets/products/kw-20.svg"
+      },
+      {
+        "skuId": "KW20-CH-23",
+        "colorName": "樱桃原木",
+        "colorHex": "#A46B46",
+        "size": "23.5cm",
+        "priceCents": 13800,
+        "stock": 11,
+        "image": "assets/products/kw-20_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "胡桃木嵌铜线香盒摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-21",
+    "name": "水洗天然亚麻长茶席",
+    "subtitle": "法国雨露麻手织流苏 · 越洗越柔软",
+    "category": "家居织物",
+    "material": "天然亚麻",
+    "rating": 4.8,
+    "salesCount": 309,
+    "featured": true,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然天然亚麻原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-21.svg",
+    "skus": [
+      {
+        "skuId": "KW21-NT-180",
+        "colorName": "原麻燕麦色",
+        "colorHex": "#BFB29E",
+        "size": "32×180cm",
+        "priceCents": 16800,
+        "stock": 16,
+        "image": "assets/products/kw-21.svg"
+      },
+      {
+        "skuId": "KW21-SG-180",
+        "colorName": "苔藓灰绿",
+        "colorHex": "#6D7B6E",
+        "size": "32×180cm",
+        "priceCents": 17800,
+        "stock": 8,
+        "image": "assets/products/kw-21_2.svg"
+      },
+      {
+        "skuId": "KW21-CH-220",
+        "colorName": "炭灰加长",
+        "colorHex": "#4D4B48",
+        "size": "32×220cm",
+        "priceCents": 20800,
+        "stock": 5,
+        "image": "assets/products/kw-21_3.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "水洗天然亚麻长茶席摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-22",
+    "name": "草木染粗织亚麻餐垫四片装",
+    "subtitle": "防烫耐磨隔热 · 餐桌仪式感",
+    "category": "家居织物",
+    "material": "天然亚麻",
+    "rating": 4.7,
+    "salesCount": 238,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然天然亚麻原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-22.svg",
+    "skus": [
+      {
+        "skuId": "KW22-KH-4P",
+        "colorName": "茶褐草木染",
+        "colorHex": "#8E7A65",
+        "size": "30×45cm×4",
+        "priceCents": 13800,
+        "stock": 19,
+        "image": "assets/products/kw-22.svg"
+      },
+      {
+        "skuId": "KW22-IN-4P",
+        "colorName": "蓝靛草木染",
+        "colorHex": "#495B6E",
+        "size": "30×45cm×4",
+        "priceCents": 14800,
+        "stock": 7,
+        "image": "assets/products/kw-22_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "断水很干脆，握持手感贴合指腹，日常泡乌龙和白茶每天都在用。"
+      },
+      {
+        "author": "周舟",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "草木染粗织亚麻餐垫四片装摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-23",
+    "name": "手工拼接侘寂亚麻抱枕套",
+    "subtitle": "隐形拉链 · 含高弹羽绒棉芯可选",
+    "category": "家居织物",
+    "material": "天然亚麻",
+    "rating": 4.6,
+    "salesCount": 179,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然天然亚麻原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-23.svg",
+    "skus": [
+      {
+        "skuId": "KW23-TC-45",
+        "colorName": "赤陶拼色(仅套)",
+        "colorHex": "#9E785F",
+        "size": "45×45cm",
+        "priceCents": 12800,
+        "stock": 15,
+        "image": "assets/products/kw-23.svg"
+      },
+      {
+        "skuId": "KW23-TC-45C",
+        "colorName": "赤陶拼色(含芯)",
+        "colorHex": "#9E785F",
+        "size": "45×45cm+芯",
+        "priceCents": 18800,
+        "stock": 9,
+        "image": "assets/products/kw-23_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "周舟",
+        "rating": 4,
+        "date": "2026-11-18",
+        "comment": "整体质感极佳，窑变斑纹每一件都独一无二，物流两天就收到了。"
+      },
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "手工拼接侘寂亚麻抱枕套摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  },
+  {
+    "id": "kw-24",
+    "name": "黑胡桃榫卯干泡茶盘",
+    "subtitle": "整板挖槽排水 · 典藏限量版",
+    "category": "茶器",
+    "material": "胡桃木",
+    "rating": 5.0,
+    "salesCount": 92,
+    "featured": false,
+    "craftNotes": "由器物社合作陶艺/木作工坊纯手工制作，选用天然胡桃木原料，每件器物在尺寸与釉色纹理上带有微妙的手作差异。",
+    "careGuide": "建议使用温水轻柔手洗并自然阴干，避免钢丝球刮擦与骤冷骤热。",
+    "defaultImage": "assets/products/kw-24.svg",
+    "skus": [
+      {
+        "skuId": "KW24-WN-45",
+        "colorName": "黑胡桃典藏",
+        "colorHex": "#4D3323",
+        "size": "45×26cm",
+        "priceCents": 46800,
+        "stock": 0,
+        "image": "assets/products/kw-24.svg"
+      },
+      {
+        "skuId": "KW24-WN-52",
+        "colorName": "黑胡桃大师版",
+        "colorHex": "#3C2618",
+        "size": "52×28cm",
+        "priceCents": 54800,
+        "stock": 0,
+        "image": "assets/products/kw-24_2.svg"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "林栖",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "釉面温润细腻，实物比线稿更有手作呼吸感，包装里垫了双层蜂窝纸非常稳妥。"
+      },
+      {
+        "author": "陈默",
+        "rating": 5,
+        "date": "2026-12-04",
+        "comment": "黑胡桃榫卯干泡茶盘摆在茶席和餐桌上非常耐看，做工扎实。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,223 @@
+{
+  "problem_id": 8288,
+  "order_code": "#00009",
+  "scenario": "电商店铺·Visual Coding 网站开发·中等",
+  "project_slug": "kiwu-craft-store",
+  "version": "1.0.0",
+  "total_criteria": 26,
+  "dimensions": {
+    "visual": 8,
+    "functional": 10,
+    "quantitative": 8
+  },
+  "criteria": [
+    {
+      "id": "V-01",
+      "dimension": "visual",
+      "requirement_ref": "R1-1.1",
+      "criterion": "1440×900 桌面端视口下页面无横向滚动溢出（scrollWidth <= clientWidth）",
+      "verification_method": "Playwright desktop viewport check",
+      "pass_condition": "document.documentElement.scrollWidth <= window.innerWidth"
+    },
+    {
+      "id": "V-02",
+      "dimension": "visual",
+      "requirement_ref": "R2-3",
+      "criterion": "390×844 移动端视口下页面无横向滚动溢出（scrollWidth <= clientWidth）",
+      "verification_method": "Playwright mobile viewport check",
+      "pass_condition": "document.documentElement.scrollWidth <= window.innerWidth"
+    },
+    {
+      "id": "V-03",
+      "dimension": "visual",
+      "requirement_ref": "R1-1.2",
+      "criterion": "全部 24 款商品及精选展示图片均正常加载，零破图（complete && naturalWidth > 0）",
+      "verification_method": "Playwright image audit",
+      "pass_condition": "brokenImages === 0 && totalProductImages >= 24"
+    },
+    {
+      "id": "V-04",
+      "dimension": "visual",
+      "requirement_ref": "R1-1.1",
+      "criterion": "主按钮与正文配色满足 WCAG AA 对比度标准（>= 4.5:1）",
+      "verification_method": "Playwright computed style luminance calculation",
+      "pass_condition": "bodyContrast >= 4.5 && primaryBtnContrast >= 4.5"
+    },
+    {
+      "id": "V-05",
+      "dimension": "visual",
+      "requirement_ref": "R1-1.1",
+      "criterion": "商品网格在桌面端 1440px 为 4 列对齐、移动端 390px 为 2 列对齐，且卡片边界框零重叠",
+      "verification_method": "Playwright bounding box geometry check",
+      "pass_condition": "desktopCols === 4 && mobileCols === 2 && overlapCount === 0"
+    },
+    {
+      "id": "V-06",
+      "dimension": "visual",
+      "requirement_ref": "R1-1.4",
+      "criterion": "侧滑购物袋抽屉打开时渲染半透明遮罩并锁定背景页面滚动（body overflow: hidden）",
+      "verification_method": "Playwright drawer style assertion",
+      "pass_condition": "cartDrawerVisible && bodyOverflow === 'hidden'"
+    },
+    {
+      "id": "V-07",
+      "dimension": "visual",
+      "requirement_ref": "R2-3",
+      "criterion": "移动端底部 4 项导航栏在 390×844 视口可见，在 1440×900 桌面视口隐藏",
+      "verification_method": "Playwright responsive nav visibility check",
+      "pass_condition": "mobileNavVisibleOnMobile && !mobileNavVisibleOnDesktop"
+    },
+    {
+      "id": "V-08",
+      "dimension": "visual",
+      "requirement_ref": "R1-1.1",
+      "criterion": "全流程无控制台 console error 与未捕获页面异常（pageerror）",
+      "verification_method": "Playwright console & pageerror listener",
+      "pass_condition": "consoleErrors.length === 0 && pageErrors.length === 0"
+    },
+    {
+      "id": "F-01",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.2",
+      "criterion": "类目、材质、价格区间与关键词组合筛选（AND 逻辑）即时更新商品列表与结果计数",
+      "verification_method": "Playwright interactive filter test",
+      "pass_condition": "filteredCount > 0 && filteredCount < 24 && allCardsMatchCriteria"
+    },
+    {
+      "id": "F-02",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.2",
+      "criterion": "勾选「仅看有货」隐藏全规格售罄商品（kw-24）并显示 23 款，点击「重置筛选」恢复 24 款",
+      "verification_method": "Playwright stock filter & reset test",
+      "pass_condition": "inStockCount === 23 && !hasKw24 && afterResetCount === 24"
+    },
+    {
+      "id": "F-03",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.2",
+      "criterion": "按价格升序/降序排序后，商品卡片展示价格严格单调有序",
+      "verification_method": "Playwright sort monotonicity test",
+      "pass_condition": "ascMonotonic && descMonotonic"
+    },
+    {
+      "id": "F-04",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.3",
+      "criterion": "商品详情弹窗切换 SKU 规格时，主图、价格与库存标签同步联动更新",
+      "verification_method": "Playwright product modal SKU switch test",
+      "pass_condition": "imageChanged && priceChanged && stockTextUpdated"
+    },
+    {
+      "id": "F-05",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.3",
+      "criterion": "选中售罄 SKU（KW01-SN-150）时展示缺货提示且「加入购物袋」按钮为 disabled",
+      "verification_method": "Playwright sold-out SKU assertion",
+      "pass_condition": "stockBadgeContainsSoldOut && addBtnDisabled === true"
+    },
+    {
+      "id": "F-06",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.3",
+      "criterion": "加入或增加数量超过该 SKU 实际库存上限时被拦截并提示库存上限",
+      "verification_method": "Playwright stock ceiling assertion",
+      "pass_condition": "qtyCappedAtStock && warningShown"
+    },
+    {
+      "id": "F-07",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.4",
+      "criterion": "输入 CRAFT10（不区分大小写）准确享受 9 折；输入无效优惠码弹出中文错误提示且不改金额",
+      "verification_method": "Playwright coupon validation test",
+      "pass_condition": "craft10DiscountMatches10Pct && invalidCouponShowsErrorWithoutChangingTotal"
+    },
+    {
+      "id": "F-08",
+      "dimension": "functional",
+      "requirement_ref": "R2-2",
+      "criterion": "WELCOME30 未满 ¥260 拒绝并提示差额，满 ¥260 应用减 ¥30 且自动互斥替换 CRAFT10，支持移除",
+      "verification_method": "Playwright coupon mutual exclusion test",
+      "pass_condition": "welcome30UnderThresholdRejected && welcome30ReplacesCraft10 && removable"
+    },
+    {
+      "id": "F-09",
+      "dimension": "functional",
+      "requirement_ref": "R2-1",
+      "criterion": "收藏按钮更新顶栏角标，打开愿望清单抽屉支持刷新持久化与一键加入购物袋（售罄品禁用）",
+      "verification_method": "Playwright wishlist persistence & move-to-cart test",
+      "pass_condition": "wishlistPersistsAfterReload && moveToCartIncrementsBag && soldOutDisabledInWishlist"
+    },
+    {
+      "id": "F-10",
+      "dimension": "functional",
+      "requirement_ref": "R1-1.5",
+      "criterion": "结账表单空值/非法手机号被字段级报错拦截；合法提交生成 KW-YYYYMMDD-XXXX 订单凭证并清空购物袋",
+      "verification_method": "Playwright checkout validation & submission test",
+      "pass_condition": "invalidBlockedWithErrors && orderNumberMatchesRegex && cartClearedToZero"
+    },
+    {
+      "id": "Q-01",
+      "dimension": "quantitative",
+      "requirement_ref": "R1-1.2",
+      "criterion": "初始页面渲染恰好 24 款独立商品，与 02_inputs/products_24.json 一致",
+      "verification_method": "Playwright catalog count check",
+      "pass_condition": "renderedCardCount === 24"
+    },
+    {
+      "id": "Q-02",
+      "dimension": "quantitative",
+      "requirement_ref": "R1-1.4",
+      "criterion": "整数分计价引擎对多 SKU 组合、9 折与满减计算与独立真值误差为 0 分",
+      "verification_method": "Vitest pricing ground truth + Playwright UI display check",
+      "pass_condition": "pricingErrorCents === 0"
+    },
+    {
+      "id": "Q-03",
+      "dimension": "quantitative",
+      "requirement_ref": "R1-1.4",
+      "criterion": "免运费阶梯边界精确：折后 29999 分收 ¥18.00，折后 30000 分收 ¥0.00，空车运费 ¥0.00",
+      "verification_method": "Vitest boundary assertion + Playwright shipping meter toggle",
+      "pass_condition": "shippingAt29999 === 1800 && shippingAt30000 === 0 && shippingAtEmpty === 0"
+    },
+    {
+      "id": "Q-04",
+      "dimension": "quantitative",
+      "requirement_ref": "R1-1.4",
+      "criterion": "购物车商品数量与已应用优惠码在浏览器整页刷新（reload）后 100% 保持不变",
+      "verification_method": "Playwright reload persistence verification",
+      "pass_condition": "cartCountBefore === cartCountAfter && couponBefore === couponAfter"
+    },
+    {
+      "id": "Q-05",
+      "dimension": "quantitative",
+      "requirement_ref": "R1-1.2",
+      "criterion": "点击类目筛选到 DOM 商品列表重绘完成耗时 < 100ms",
+      "verification_method": "Playwright high-resolution performance timing",
+      "pass_condition": "filterLatencyMs < 100"
+    },
+    {
+      "id": "Q-06",
+      "dimension": "quantitative",
+      "requirement_ref": "AC-2",
+      "criterion": "干净环境 TypeScript 类型检查与 Vite 生产构建（tsc --noEmit && vite build）退出码为 0",
+      "verification_method": "CLI build exit code check",
+      "pass_condition": "buildExitCode === 0"
+    },
+    {
+      "id": "Q-07",
+      "dimension": "quantitative",
+      "requirement_ref": "AC-2",
+      "criterion": "Vitest 计价/库存/筛选/结账核心单元测试 100% 通过（退出码为 0）",
+      "verification_method": "CLI vitest run exit code check",
+      "pass_condition": "vitestExitCode === 0 && failedTests === 0"
+    },
+    {
+      "id": "Q-08",
+      "dimension": "quantitative",
+      "requirement_ref": "AC-5",
+      "criterion": "MANIFEST.json 订单 8288 场景校验、四部分完整性、数据一致性与全文件 SHA-256 防重指纹校验 100% 通过",
+      "verification_method": "node 04_rubric/verify_manifest.mjs",
+      "pass_condition": "manifestExitCode === 0"
+    }
+  ]
+}

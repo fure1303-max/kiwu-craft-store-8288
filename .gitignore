@@ -1,0 +1,9 @@
+.env
+.env.*
+*.local
+secrets.*
+node_modules/
+03_reference/node_modules/
+03_reference/dist/
+.DS_Store
+*.log

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="青影手拉胚侧把急须壶 - 苍苔亚光">
+
+  <defs>
+    <linearGradient id="bg_kw-02_2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF3EE"/>
+      <stop offset="100%" stop-color="#DCE5DC"/>
+    </linearGradient>
+    <radialGradient id="glaze_kw-02_2" cx="36%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F0E9DE"/>
+      <stop offset="55%" stop-color="#415247"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0.92"/>
+    </radialGradient>
+    <linearGradient id="rim_kw-02_2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#415247"/>
+      <stop offset="50%" stop-color="#F0E9DE"/>
+      <stop offset="100%" stop-color="#415247"/>
+    </linearGradient>
+    <radialGradient id="shadow_kw-02_2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F1D1A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg_kw-02_2)"/>
+  <rect x="0" y="338" width="480" height="142" fill="#E8DFD1" opacity="0.45"/>
+  <line x1="0" y1="338" x2="480" y2="338" stroke="#D5C8B5" stroke-width="1"/>
+  <ellipse cx="240" cy="368" rx="122" ry="22" fill="url(#shadow_kw-02_2)"/>
+
+
+  <path d="M150 232 C110 226 98 184 120 170 C134 162 152 192 162 206" fill="none" stroke="#415247" stroke-width="16" stroke-linecap="round"/>
+  <path d="M326 218 C368 214 378 274 338 296 C324 304 316 302 310 296" fill="none" stroke="#415247" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="240" cy="264" rx="98" ry="86" fill="url(#glaze_kw-02_2)"/>
+  <ellipse cx="240" cy="184" rx="58" ry="14" fill="url(#rim_kw-02_2)" stroke="#3B312B" stroke-width="2"/>
+  <circle cx="240" cy="164" r="14" fill="#415247" stroke="#F0E9DE" stroke-width="2"/>
+  <rect x="196" y="342" width="88" height="14" rx="6" fill="#4E4239"/>
+
+  <text x="28" y="454" font-family="Georgia, serif" font-size="13" fill="#6B6257" letter-spacing="2">KIWU STUDIO · KW-02_2</text>
+</svg>

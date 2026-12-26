@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="孤峰细颈单枝粗陶花瓶 - 砾石暖灰">
+
+  <defs>
+    <linearGradient id="bg_kw-13_1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F0EA"/>
+      <stop offset="100%" stop-color="#E6DFD5"/>
+    </linearGradient>
+    <radialGradient id="glaze_kw-13_1" cx="36%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C5B8A8"/>
+      <stop offset="55%" stop-color="#7C6E60"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0.92"/>
+    </radialGradient>
+    <linearGradient id="rim_kw-13_1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C6E60"/>
+      <stop offset="50%" stop-color="#C5B8A8"/>
+      <stop offset="100%" stop-color="#7C6E60"/>
+    </linearGradient>
+    <radialGradient id="shadow_kw-13_1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F1D1A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg_kw-13_1)"/>
+  <rect x="0" y="338" width="480" height="142" fill="#E8DFD1" opacity="0.45"/>
+  <line x1="0" y1="338" x2="480" y2="338" stroke="#D5C8B5" stroke-width="1"/>
+  <ellipse cx="240" cy="368" rx="122" ry="22" fill="url(#shadow_kw-13_1)"/>
+
+
+  <path d="M210 112 L270 112 L264 176 C308 214 316 286 286 350 L194 350 C164 286 172 214 216 176 Z" fill="url(#glaze_kw-13_1)"/>
+  <ellipse cx="240" cy="112" rx="30" ry="8" fill="#C5B8A8" stroke="#7C6E60" stroke-width="2"/>
+  <path d="M236 112 C222 72 258 58 274 44" fill="none" stroke="#5A6B52" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="268" cy="54" rx="16" ry="7" transform="rotate(-28 268 54)" fill="#6C8262"/>
+  <ellipse cx="222" cy="76" rx="13" ry="6" transform="rotate(24 222 76)" fill="#7E9674"/>
+
+  <text x="28" y="454" font-family="Georgia, serif" font-size="13" fill="#6B6257" letter-spacing="2">KIWU STUDIO · KW-13_1</text>
+</svg>

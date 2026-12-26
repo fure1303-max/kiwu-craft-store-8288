@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="原野芝麻釉手工平盘 - 焦糖褐边">
+
+  <defs>
+    <linearGradient id="bg_kw-07_3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F3EE"/>
+      <stop offset="100%" stop-color="#E8E1D6"/>
+    </linearGradient>
+    <radialGradient id="glaze_kw-07_3" cx="36%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F0E9DE"/>
+      <stop offset="55%" stop-color="#8B634B"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0.92"/>
+    </radialGradient>
+    <linearGradient id="rim_kw-07_3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B634B"/>
+      <stop offset="50%" stop-color="#F0E9DE"/>
+      <stop offset="100%" stop-color="#8B634B"/>
+    </linearGradient>
+    <radialGradient id="shadow_kw-07_3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F1D1A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1F1D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg_kw-07_3)"/>
+  <rect x="0" y="338" width="480" height="142" fill="#E8DFD1" opacity="0.45"/>
+  <line x1="0" y1="338" x2="480" y2="338" stroke="#D5C8B5" stroke-width="1"/>
+  <ellipse cx="240" cy="368" rx="122" ry="22" fill="url(#shadow_kw-07_3)"/>
+
+
+  <ellipse cx="240" cy="252" rx="146" ry="104" fill="url(#glaze_kw-07_3)"/>
+  <ellipse cx="240" cy="248" rx="128" ry="88" fill="none" stroke="#F0E9DE" stroke-width="3" opacity="0.65"/>
+  <ellipse cx="240" cy="250" rx="86" ry="56" fill="#F0E9DE" opacity="0.35"/>
+  <circle cx="195" cy="218" r="3" fill="#4A3F35" opacity="0.5"/>
+  <circle cx="282" cy="276" r="2.5" fill="#4A3F35" opacity="0.45"/>
+  <circle cx="255" cy="210" r="2" fill="#4A3F35" opacity="0.4"/>
+
+  <text x="28" y="454" font-family="Georgia, serif" font-size="13" fill="#6B6257" letter-spacing="2">KIWU STUDIO · KW-07_3</text>
+</svg>
